@@ -1,0 +1,31 @@
+﻿2026-12-02T12:59:49.1880450Z ##[group]Run New-Item -ItemType Directory -Force out | Out-Null
+2026-12-02T12:59:49.1880918Z [36;1mNew-Item -ItemType Directory -Force out | Out-Null[0m
+2026-12-02T12:59:49.1881217Z [36;1m$sw = [Diagnostics.Stopwatch]::StartNew()[0m
+2026-12-02T12:59:49.1881611Z [36;1m# soffice.exe returns immediately when started from PowerShell: wait for the real process.[0m
+2026-12-02T12:59:49.1881960Z [36;1m$args = @([0m
+2026-12-02T12:59:49.1882170Z [36;1m  '--headless','--norestore','--nolockcheck',[0m
+2026-12-02T12:59:49.1882450Z [36;1m  '-env:UserInstallation=file:///C:/lo-profile',[0m
+2026-12-02T12:59:49.1882798Z [36;1m  '--convert-to','pdf','--outdir','out','fixtures\gost_akt_fixture.docx'[0m
+2026-12-02T12:59:49.1883086Z [36;1m)[0m
+2026-12-02T12:59:49.1884340Z [36;1m$p = Start-Process -FilePath "C:\Program Files\LibreOffice\program\soffice.exe" -ArgumentList $args -Wait -PassThru -NoNewWindow[0m
+2026-12-02T12:59:49.1884878Z [36;1m"exit_code=$($p.ExitCode)" | Tee-Object -FilePath convert_time.txt[0m
+2026-12-02T12:59:49.1885221Z [36;1m$sw.Stop()[0m
+2026-12-02T12:59:49.1885589Z [36;1m"convert_seconds=$([math]::Round($sw.Elapsed.TotalSeconds,1))" | Tee-Object -FilePath convert_time.txt -Append[0m
+2026-12-02T12:59:49.1886029Z [36;1mGet-ChildItem out | Format-Table Name, Length[0m
+2026-12-02T12:59:49.1886377Z [36;1mif (-not (Test-Path "out\gost_akt_fixture.pdf")) { throw "PDF не создан" }[0m
+2026-12-02T12:59:49.1954022Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-02T12:59:49.1954319Z env:
+2026-12-02T12:59:49.1954564Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:59:49.1954917Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+2026-12-02T12:59:49.1955282Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:59:49.1955590Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:59:49.1955895Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:59:49.1956149Z ##[endgroup]
+2026-12-02T12:59:57.1237389Z convert D:\a\win-doc-probe\win-doc-probe\fixtures\gost_akt_fixture.docx as a Writer document -> D:\a\win-doc-probe\win-doc-probe\out\gost_akt_fixture.pdf using filter : writer_pdf_Export
+2026-12-02T12:59:57.4839475Z exit_code=0
+2026-12-02T12:59:57.4918250Z convert_seconds=7.9
+2026-12-02T12:59:57.4987494Z 
+2026-12-02T12:59:57.4997875Z [32;1mName                [0m[32;1m Length[0m
+2026-12-02T12:59:57.4998398Z [32;1m----                [0m [32;1m------[0m
+2026-12-02T12:59:57.4998857Z gost_akt_fixture.pdf  36614
+2026-12-02T12:59:57.5001691Z 

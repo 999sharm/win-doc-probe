@@ -1,0 +1,55 @@
+﻿2026-12-02T13:00:07.5759287Z ##[group]Run python -m pip install openpyxl
+2026-12-02T13:00:07.5759681Z [36;1mpython -m pip install openpyxl[0m
+2026-12-02T13:00:07.5759938Z [36;1mpython mk_xlsx.py[0m
+2026-12-02T13:00:07.5760427Z [36;1mNew-Item -ItemType Directory -Force recalc | Out-Null[0m
+2026-12-02T13:00:07.5760742Z [36;1m$args = @([0m
+2026-12-02T13:00:07.5760975Z [36;1m  '--headless','--norestore','--nolockcheck',[0m
+2026-12-02T13:00:07.5761314Z [36;1m  '-env:UserInstallation=file:///C:/lo-profile2',[0m
+2026-12-02T13:00:07.5761762Z [36;1m  '--convert-to','xlsx:Calc MS Excel 2007 XML','--outdir','recalc','out\calc_probe.xlsx'[0m
+2026-12-02T13:00:07.5762150Z [36;1m)[0m
+2026-12-02T13:00:07.5762852Z [36;1m$p = Start-Process -FilePath "C:\Program Files\LibreOffice\program\soffice.exe" -ArgumentList $args -Wait -PassThru -NoNewWindow[0m
+2026-12-02T13:00:07.5763642Z [36;1m"recalc_exit_code=$($p.ExitCode)"[0m
+2026-12-02T13:00:07.5764155Z [36;1mpython check_xlsx.py recalc\calc_probe.xlsx[0m
+2026-12-02T13:00:07.5818859Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-02T13:00:07.5819187Z env:
+2026-12-02T13:00:07.5819432Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T13:00:07.5819880Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+2026-12-02T13:00:07.5820306Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T13:00:07.5820677Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T13:00:07.5821041Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T13:00:07.5821328Z ##[endgroup]
+2026-12-02T13:00:09.0187599Z Collecting openpyxl
+2026-12-02T13:00:09.2026029Z   Downloading openpyxl-3.1.5-py2.py3-none-any.whl.metadata (2.5 kB)
+2026-12-02T13:00:09.2441869Z Collecting et-xmlfile (from openpyxl)
+2026-12-02T13:00:09.2538960Z   Downloading et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)
+2026-12-02T13:00:09.2785356Z Downloading openpyxl-3.1.5-py2.py3-none-any.whl (250 kB)
+2026-12-02T13:00:09.3760250Z Downloading et_xmlfile-2.0.0-py3-none-any.whl (18 kB)
+2026-12-02T13:00:09.4471774Z Installing collected packages: et-xmlfile, openpyxl
+2026-12-02T13:00:10.0303002Z 
+2026-12-02T13:00:10.0316998Z Successfully installed et-xmlfile-2.0.0 openpyxl-3.1.5
+2026-12-02T13:00:11.4907230Z saved out/calc_probe.xlsx
+2026-12-02T13:00:12.5050525Z Error: source file could not be loaded
+2026-12-02T13:00:12.5087309Z Error: source file could not be loaded
+2026-12-02T13:00:12.5124636Z Error: source file could not be loaded
+2026-12-02T13:00:12.5161495Z Error: source file could not be loaded
+2026-12-02T13:00:12.6723768Z convert D:\a\win-doc-probe\win-doc-probe\out\calc_probe.xlsx as a Calc document -> D:\a\win-doc-probe\win-doc-probe\recalc\calc_probe.xlsx using filter : Calc
+2026-12-02T13:00:12.6731387Z Error: Please verify input parameters... (SfxBaseModel::impl_store <file:///D:/a/win-doc-probe/win-doc-probe/recalc/calc_probe.xlsx> failed: 0x81a(Error Area:Io Class:Parameter Code:26))
+2026-12-02T13:00:12.8344693Z recalc_exit_code=1
+2026-12-02T13:00:12.9782622Z Traceback (most recent call last):
+2026-12-02T13:00:12.9788326Z   File "D:\a\win-doc-probe\win-doc-probe\check_xlsx.py", line 15, in <module>
+2026-12-02T13:00:12.9788986Z     wb = load_workbook(path, data_only=True)
+2026-12-02T13:00:12.9789336Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-02T13:00:12.9789897Z   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\openpyxl\reader\excel.py", line 346, in load_workbook
+2026-12-02T13:00:12.9790382Z     reader = ExcelReader(filename, read_only, keep_vba,
+2026-12-02T13:00:12.9790640Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-02T13:00:12.9791073Z   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\openpyxl\reader\excel.py", line 123, in __init__
+2026-12-02T13:00:12.9791487Z     self.archive = _validate_archive(fn)
+2026-12-02T13:00:12.9791695Z                    ^^^^^^^^^^^^^^^^^^^^^
+2026-12-02T13:00:12.9793861Z   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\openpyxl\reader\excel.py", line 95, in _validate_archive
+2026-12-02T13:00:12.9794309Z     archive = ZipFile(filename, 'r')
+2026-12-02T13:00:12.9795022Z               ^^^^^^^^^^^^^^^^^^^^^^
+2026-12-02T13:00:12.9795379Z   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\zipfile\__init__.py", line 1336, in __init__
+2026-12-02T13:00:13.0072881Z     self.fp = io.open(file, filemode)
+2026-12-02T13:00:13.0073220Z               ^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-02T13:00:13.0073549Z FileNotFoundError: [Errno 2] No such file or directory: 'recalc\\calc_probe.xlsx'
+2026-12-02T13:00:13.0630561Z ##[error]Process completed with exit code 1.

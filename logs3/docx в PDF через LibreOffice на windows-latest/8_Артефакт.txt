@@ -1,0 +1,35 @@
+﻿2026-12-02T13:00:13.0792014Z ##[group]Run actions/upload-artifact@v4
+2026-12-02T13:00:13.0792306Z with:
+2026-12-02T13:00:13.0792473Z   name: win-libreoffice-pdf
+2026-12-02T13:00:13.0792721Z   path: out/
+choco_time.txt
+convert_time.txt
+
+2026-12-02T13:00:13.0792952Z   retention-days: 3
+2026-12-02T13:00:13.0793126Z   if-no-files-found: warn
+2026-12-02T13:00:13.0793309Z   compression-level: 6
+2026-12-02T13:00:13.0793483Z   overwrite: false
+2026-12-02T13:00:13.0793654Z   include-hidden-files: false
+2026-12-02T13:00:13.0793848Z env:
+2026-12-02T13:00:13.0794055Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T13:00:13.0794423Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+2026-12-02T13:00:13.0794778Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T13:00:13.0795083Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T13:00:13.0795384Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T13:00:13.0795675Z ##[endgroup]
+2026-12-02T13:00:13.2308102Z (node:10000) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-02T13:00:13.2309028Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-02T13:00:13.2369860Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-02T13:00:13.2372553Z The least common ancestor is D:\a\win-doc-probe\win-doc-probe. This will be the root directory of the artifact
+2026-12-02T13:00:13.2373259Z With the provided path, there will be 5 files uploaded
+2026-12-02T13:00:13.2376946Z Artifact name is valid!
+2026-12-02T13:00:13.2378393Z Root directory input is valid!
+2026-12-02T13:00:13.4511160Z Beginning upload of artifact content to blob storage
+2026-12-02T13:00:13.4729490Z (node:10000) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-02T13:00:13.5032624Z Uploaded bytes 35523
+2026-12-02T13:00:13.5146517Z Finished uploading artifact content to blob storage!
+2026-12-02T13:00:13.5147350Z SHA256 digest of uploaded artifact zip is 26784609661b82b633b61a5de7bf8d8bbd6d8df8f675404de6a94d929424a018
+2026-12-02T13:00:13.5149608Z Finalizing artifact upload
+2026-12-02T13:00:13.8757176Z Artifact win-libreoffice-pdf.zip successfully finalized. Artifact ID 15607335704
+2026-12-02T13:00:13.8757982Z Artifact win-libreoffice-pdf has been successfully uploaded! Final size is 35523 bytes. Artifact ID is 15607335704
+2026-12-02T13:00:13.8766831Z Artifact download URL: https://github.com/999sharm/win-doc-probe/actions/runs/46886508211/artifacts/15607335704

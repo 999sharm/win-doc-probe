@@ -1,0 +1,38 @@
+﻿2026-12-02T12:58:34.4860404Z ##[group]Run python probe.py
+2026-12-02T12:58:34.4860699Z [36;1mpython probe.py[0m
+2026-12-02T12:58:34.4915802Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-02T12:58:34.4916082Z env:
+2026-12-02T12:58:34.4916232Z   PYTHONUTF8: 1
+2026-12-02T12:58:34.4916398Z   PYTHONIOENCODING: utf-8
+2026-12-02T12:58:34.4916644Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:58:34.4916992Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+2026-12-02T12:58:34.4917342Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:58:34.4917648Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:58:34.4917949Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:58:34.4918359Z ##[endgroup]
+2026-12-02T12:58:38.8942274Z # Windows runner probe
+2026-12-02T12:58:38.8942545Z 
+2026-12-02T12:58:38.8942887Z ## Проверки
+2026-12-02T12:58:38.8943021Z 
+2026-12-02T12:58:38.8943782Z - **generated_docx_styles**: `{"margins_mm": {"left": 20.0, "right": 10.0, "top": 20.0, "bottom": 20.0}, "font": "Times New Roman", "size_pt": 14.0, "align": "both", "first_line_indent_cm": 1.25, "line_spacing": 1.15}`
+2026-12-02T12:58:38.8944553Z - **generated_docx_gost_ok**: `true`
+2026-12-02T12:58:38.8945316Z - **fixture_docx_styles**: `{"margins_mm": {"left": 20.0, "right": 10.0, "top": 20.0, "bottom": 20.0}, "font": "Times New Roman", "size_pt": 14.0, "align": "both", "first_line_indent_cm": 1.25, "line_spacing": 1.15}`
+2026-12-02T12:58:38.8946279Z - **fixture_sha256**: `"ce1e384227d185a16fccbfee372f999bd202b84d4ed10bb6a831887468f417a7"`
+2026-12-02T12:58:38.8946783Z - **fixture_paragraphs**: `6`
+2026-12-02T12:58:38.8947262Z - **fixture_first_line**: `"АКТ оказанных услуг № [НОМЕР]"`
+2026-12-02T12:58:38.8947796Z - **xlsx_formulas**: `["Сумма", "=B2*C2", "=B3*C3", "=SUM(D2:D3)"]`
+2026-12-02T12:58:38.8948287Z - **xlsx_cached_values**: `["Сумма", null, null, null]`
+2026-12-02T12:58:38.8950382Z - **com**: `{"Excel.Application": "FAIL Retrieving the COM class factory for component with CLSID {00000000-0000-0000-0000-000000000000} failed due to the following error: 80040154 Class not registered (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)).", "Word.Application": "FAIL Retrieving the COM class factory for component with CLSID {00000000-0000-0000-0000-000000000000} failed due to the following error: 80040154 Class not registered (Exception from HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG))."}`
+2026-12-02T12:58:38.8953247Z - **artifacts_sha256**: `{"gost_protocol_generated.docx": "357ae7bbf31995785299e5614dadcbbbdb5db31bc4a89a0ce03154553f19a929", "calc_probe.xlsx": "610d2a30d9ed09dfbce24b34ac1edbef94c87a67f9de9e0984356486e4af5659"}`
+2026-12-02T12:58:38.8954240Z 
+2026-12-02T12:58:38.8954394Z ## Окружение
+2026-12-02T12:58:38.8954530Z 
+2026-12-02T12:58:38.8954680Z - platform: `Windows-2025Server-10.0.26100-SP0`
+2026-12-02T12:58:38.8955034Z - python: `3.12.10`
+2026-12-02T12:58:38.8955286Z - machine: `AMD64`
+2026-12-02T12:58:38.8955558Z - cwd: `D:\a\win-doc-probe\win-doc-probe`
+2026-12-02T12:58:38.8955801Z 
+2026-12-02T12:58:38.8955922Z ## Заметки
+2026-12-02T12:58:38.8956054Z 
+2026-12-02T12:58:38.8956700Z - openpyxl не пересчитывает формулы: data_only даёт None, пока файл не открыт Excel/LibreOffice. Расчёт формул — только Excel COM или LibreOffice --convert-to.
+2026-12-02T12:58:38.8957416Z RESULT: PASS

@@ -1,0 +1,8 @@
+2026-12-02T12:58:16.8200000Z Evaluating libreoffice-pdf.if
+2026-12-02T12:58:16.8200000Z Evaluating: success()
+2026-12-02T12:58:16.8200000Z Result: true
+2026-12-02T12:58:16.8270000Z Requested labels: windows-latest
+2026-12-02T12:58:16.8270000Z Job defined at: 999sharm/win-doc-probe/.github/workflows/win-doc-probe.yml@refs/heads/main
+2026-12-02T12:58:16.8270000Z Waiting for a runner to pick up this job...
+2026-12-02T12:58:16.8370000Z Job is about to start running on the hosted runner: GitHub Actions 1000000017
+2026-12-02T12:58:16.8360000Z Job is waiting for a hosted runner to come online.

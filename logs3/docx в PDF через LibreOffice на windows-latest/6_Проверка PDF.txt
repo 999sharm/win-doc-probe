@@ -1,0 +1,28 @@
+﻿2026-12-02T12:59:57.5554145Z ##[group]Run python -m pip install pypdf
+2026-12-02T12:59:57.5554504Z [36;1mpython -m pip install pypdf[0m
+2026-12-02T12:59:57.5554749Z [36;1mpython check_pdf.py[0m
+2026-12-02T12:59:57.5611749Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-02T12:59:57.5612035Z env:
+2026-12-02T12:59:57.5612253Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:59:57.5612609Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+2026-12-02T12:59:57.5613279Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:59:57.5613596Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:59:57.5613903Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:59:57.5614157Z ##[endgroup]
+2026-12-02T13:00:05.9725957Z Collecting pypdf
+2026-12-02T13:00:06.1604749Z   Downloading pypdf-7.2.0-py3-none-any.whl.metadata (7.6 kB)
+2026-12-02T13:00:06.1900995Z Downloading pypdf-7.2.0-py3-none-any.whl (428 kB)
+2026-12-02T13:00:06.6627089Z Installing collected packages: pypdf
+2026-12-02T13:00:07.1303196Z Successfully installed pypdf-7.2.0
+2026-12-02T13:00:07.4643719Z {
+2026-12-02T13:00:07.4644062Z   "pdfs": [
+2026-12-02T13:00:07.4644289Z     {
+2026-12-02T13:00:07.4644547Z       "file": "gost_akt_fixture.pdf",
+2026-12-02T13:00:07.4644874Z       "bytes": 36614,
+2026-12-02T13:00:07.4645126Z       "pages": 1,
+2026-12-02T13:00:07.4645349Z       "chars": 490,
+2026-12-02T13:00:07.4646881Z       "head": "АКТ оказанных услуг № [НОМЕР]\nг. [ГОРОД]                                          [ДАТА]\nИсполнитель  [НАИМЕНОВАНИЕ  ИСПОЛНИТЕЛЯ]  и  заказчик \n[НАИМЕНОВАНИЕ ЗАКАЗЧИКА] составили настоящий акт о том, "
+2026-12-02T13:00:07.4647559Z     }
+2026-12-02T13:00:07.4647748Z   ],
+2026-12-02T13:00:07.4647931Z   "ok": true
+2026-12-02T13:00:07.4648127Z }

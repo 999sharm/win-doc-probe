@@ -87,7 +87,7 @@ jobs:
           $args = @(
             '--headless','--norestore','--nolockcheck',
             '-env:UserInstallation=file:///C:/lo-profile2',
-            '--convert-to','xlsx:Calc MS Excel 2007 XML','--outdir','recalc','out\calc_probe.xlsx'
+            '--convert-to','"xlsx:Calc MS Excel 2007 XML"','--outdir','recalc','out\calc_probe.xlsx'
           )
           $p = Start-Process -FilePath "C:\Program Files\LibreOffice\program\soffice.exe" -ArgumentList $args -Wait -PassThru -NoNewWindow
           "recalc_exit_code=$($p.ExitCode)"

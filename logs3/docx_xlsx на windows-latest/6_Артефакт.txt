@@ -1,0 +1,32 @@
+﻿2026-12-02T12:58:39.0563716Z ##[group]Run actions/upload-artifact@v4
+2026-12-02T12:58:39.0564043Z with:
+2026-12-02T12:58:39.0564227Z   name: win-doc-probe-out
+2026-12-02T12:58:39.0564441Z   path: out/
+2026-12-02T12:58:39.0564610Z   retention-days: 3
+2026-12-02T12:58:39.0564791Z   if-no-files-found: warn
+2026-12-02T12:58:39.0564978Z   compression-level: 6
+2026-12-02T12:58:39.0565170Z   overwrite: false
+2026-12-02T12:58:39.0565332Z   include-hidden-files: false
+2026-12-02T12:58:39.0565506Z env:
+2026-12-02T12:58:39.0565643Z   PYTHONUTF8: 1
+2026-12-02T12:58:39.0565801Z   PYTHONIOENCODING: utf-8
+2026-12-02T12:58:39.0566041Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:58:39.0566403Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+2026-12-02T12:58:39.0566762Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:58:39.0567089Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:58:39.0567405Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:58:39.0567713Z ##[endgroup]
+2026-12-02T12:58:39.2284168Z (node:7992) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-02T12:58:39.2284757Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-02T12:58:39.2339446Z With the provided path, there will be 4 files uploaded
+2026-12-02T12:58:39.2343407Z Artifact name is valid!
+2026-12-02T12:58:39.2344619Z Root directory input is valid!
+2026-12-02T12:58:39.4563802Z Beginning upload of artifact content to blob storage
+2026-12-02T12:58:39.4812415Z (node:7992) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-02T12:58:39.5094641Z Uploaded bytes 41562
+2026-12-02T12:58:39.5232505Z Finished uploading artifact content to blob storage!
+2026-12-02T12:58:39.5233574Z SHA256 digest of uploaded artifact zip is f4ed9e82cdfa01bb138f2dd114dbcf56c98be0a5dcaf056a754b475399c3501e
+2026-12-02T12:58:39.5235376Z Finalizing artifact upload
+2026-12-02T12:58:39.9142001Z Artifact win-doc-probe-out.zip successfully finalized. Artifact ID 15608805117
+2026-12-02T12:58:39.9142792Z Artifact win-doc-probe-out has been successfully uploaded! Final size is 41562 bytes. Artifact ID is 15608805117
+2026-12-02T12:58:39.9151607Z Artifact download URL: https://github.com/999sharm/win-doc-probe/actions/runs/46886508211/artifacts/15608805117
