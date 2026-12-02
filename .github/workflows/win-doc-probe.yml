@@ -78,6 +78,20 @@ jobs:
         run: |
           python -m pip install pypdf
           python check_pdf.py
+      - name: Пересчёт формул xlsx через LibreOffice
+        shell: pwsh
+        run: |
+          python -m pip install openpyxl
+          python mk_xlsx.py
+          New-Item -ItemType Directory -Force recalc | Out-Null
+          $args = @(
+            '--headless','--norestore','--nolockcheck',
+            '-env:UserInstallation=file:///C:/lo-profile2',
+            '--convert-to','xlsx:Calc MS Excel 2007 XML','--outdir','recalc','out\calc_probe.xlsx'
+          )
+          $p = Start-Process -FilePath "C:\Program Files\LibreOffice\program\soffice.exe" -ArgumentList $args -Wait -PassThru -NoNewWindow
+          "recalc_exit_code=$($p.ExitCode)"
+          python check_xlsx.py recalc\calc_probe.xlsx
       - name: Артефакт
         if: always()
         uses: actions/upload-artifact@v4
