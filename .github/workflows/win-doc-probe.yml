@@ -18,6 +18,9 @@ jobs:
     name: docx/xlsx на windows-latest
     runs-on: windows-latest
     timeout-minutes: 15
+    env:
+      PYTHONUTF8: '1'
+      PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -59,10 +62,18 @@ jobs:
         run: |
           New-Item -ItemType Directory -Force out | Out-Null
           $sw = [Diagnostics.Stopwatch]::StartNew()
-          & "C:\Program Files\LibreOffice\program\soffice.exe" --headless --norestore --convert-to pdf --outdir out fixtures\gost_akt_fixture.docx
+          # soffice.exe returns immediately when started from PowerShell: wait for the real process.
+          $args = @(
+            '--headless','--norestore','--nolockcheck',
+            '-env:UserInstallation=file:///C:/lo-profile',
+            '--convert-to','pdf','--outdir','out','fixtures\gost_akt_fixture.docx'
+          )
+          $p = Start-Process -FilePath "C:\Program Files\LibreOffice\program\soffice.exe" -ArgumentList $args -Wait -PassThru -NoNewWindow
+          "exit_code=$($p.ExitCode)" | Tee-Object -FilePath convert_time.txt
           $sw.Stop()
-          "convert_seconds=$([math]::Round($sw.Elapsed.TotalSeconds,1))" | Tee-Object -FilePath convert_time.txt
+          "convert_seconds=$([math]::Round($sw.Elapsed.TotalSeconds,1))" | Tee-Object -FilePath convert_time.txt -Append
           Get-ChildItem out | Format-Table Name, Length
+          if (-not (Test-Path "out\gost_akt_fixture.pdf")) { throw "PDF не создан" }
       - name: Проверка PDF
         run: |
           python -m pip install pypdf

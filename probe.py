@@ -25,6 +25,14 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_LINE_SPACING
 from docx.shared import Mm, Pt
 from openpyxl import Workbook, load_workbook
 
+# Windows console default code page breaks Cyrillic output (UnicodeEncodeError);
+# reconfigure explicitly so logs stay readable and the step does not fail on a print().
+for stream in (sys.stdout, sys.stderr):
+    try:
+        stream.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:  # noqa: BLE001
+        pass
+
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 OUT = "out"
 os.makedirs(OUT, exist_ok=True)

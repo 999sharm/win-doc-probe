@@ -1,0 +1,18 @@
+﻿2026-12-02T12:49:45.2832716Z ##[group]Run python probe.py
+2026-12-02T12:49:45.2833179Z [36;1mpython probe.py[0m
+2026-12-02T12:49:45.2905024Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-02T12:49:45.2905400Z env:
+2026-12-02T12:49:45.2905694Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:49:45.2906171Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+2026-12-02T12:49:45.2906625Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:49:45.2907038Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:49:45.2907442Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:49:45.2907758Z ##[endgroup]
+2026-12-02T12:49:48.7901126Z Traceback (most recent call last):
+2026-12-02T12:49:48.7911181Z   File "D:\a\win-doc-probe\win-doc-probe\probe.py", line 201, in <module>
+2026-12-02T12:49:48.7911909Z     print("\n".join(lines))
+2026-12-02T12:49:48.7912682Z   File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\encodings\cp1252.py", line 19, in encode
+2026-12-02T12:49:48.7953626Z     return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+2026-12-02T12:49:48.7954629Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-02T12:49:48.7955532Z UnicodeEncodeError: 'charmap' codec can't encode characters in position 29-36: character maps to <undefined>
+2026-12-02T12:49:48.9226029Z ##[error]Process completed with exit code 1.

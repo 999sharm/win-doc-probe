@@ -1,0 +1,21 @@
+﻿2026-12-02T12:51:28.0651399Z ##[group]Run python -m pip install pypdf
+2026-12-02T12:51:28.0652000Z [36;1mpython -m pip install pypdf[0m
+2026-12-02T12:51:28.0652436Z [36;1mpython check_pdf.py[0m
+2026-12-02T12:51:28.0769359Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-02T12:51:28.0769930Z env:
+2026-12-02T12:51:28.0770356Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:51:28.0771111Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+2026-12-02T12:51:28.0771895Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:51:28.0772609Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:51:28.0774224Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:51:28.0774827Z ##[endgroup]
+2026-12-02T12:51:36.4173992Z Collecting pypdf
+2026-12-02T12:51:36.6571738Z   Downloading pypdf-7.2.0-py3-none-any.whl.metadata (7.6 kB)
+2026-12-02T12:51:36.6990671Z Downloading pypdf-7.2.0-py3-none-any.whl (428 kB)
+2026-12-02T12:51:37.1425344Z Installing collected packages: pypdf
+2026-12-02T12:51:37.6089057Z Successfully installed pypdf-7.2.0
+2026-12-02T12:51:37.9814059Z {
+2026-12-02T12:51:37.9814556Z   "pdfs": [],
+2026-12-02T12:51:37.9815032Z   "ok": false
+2026-12-02T12:51:37.9815504Z }
+2026-12-02T12:51:38.1086314Z ##[error]Process completed with exit code 1.

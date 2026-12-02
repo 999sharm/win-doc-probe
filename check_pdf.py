@@ -7,6 +7,12 @@ import sys
 
 from pypdf import PdfReader
 
+for stream in (sys.stdout, sys.stderr):
+    try:
+        stream.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:  # noqa: BLE001
+        pass
+
 pdfs = glob.glob("out/*.pdf")
 res = {"pdfs": []}
 for p in pdfs:

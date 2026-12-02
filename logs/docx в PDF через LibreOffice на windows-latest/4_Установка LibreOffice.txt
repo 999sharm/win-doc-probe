@@ -1,0 +1,37 @@
+﻿2026-12-02T12:49:36.7582164Z ##[group]Run $sw = [Diagnostics.Stopwatch]::StartNew()
+2026-12-02T12:49:36.7582930Z [36;1m$sw = [Diagnostics.Stopwatch]::StartNew()[0m
+2026-12-02T12:49:36.7583556Z [36;1mchoco install libreoffice-fresh -y --no-progress[0m
+2026-12-02T12:49:36.7584079Z [36;1m$sw.Stop()[0m
+2026-12-02T12:49:36.7584774Z [36;1m"choco_seconds=$([math]::Round($sw.Elapsed.TotalSeconds,1))" | Tee-Object -FilePath choco_time.txt[0m
+2026-12-02T12:49:36.7585741Z [36;1mTest-Path "C:\Program Files\LibreOffice\program\soffice.exe"[0m
+2026-12-02T12:49:36.8264413Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-02T12:49:36.8265000Z env:
+2026-12-02T12:49:36.8265428Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:49:36.8266217Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+2026-12-02T12:49:36.8267002Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:49:36.8267595Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:49:36.8268218Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:49:36.8268672Z ##[endgroup]
+2026-12-02T12:49:40.2775924Z Chocolatey v2.7.5
+2026-12-02T12:49:40.5676434Z Installing the following packages:
+2026-12-02T12:49:40.5682544Z libreoffice-fresh
+2026-12-02T12:49:40.5686983Z By installing, you accept licenses for the packages.
+2026-12-02T12:49:43.8794702Z Downloading package from source 'https://community.chocolatey.org/api/v2/'
+2026-12-02T12:49:44.2646521Z 
+2026-12-02T12:49:44.2647116Z libreoffice-fresh v26.8.3 [Approved]
+2026-12-02T12:49:44.2858490Z libreoffice-fresh package files install completed. Performing other installation steps.
+2026-12-02T12:49:48.9343837Z Downloading libreoffice-fresh 64 bit
+2026-12-02T12:49:48.9344833Z   from 'https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi'
+2026-12-02T12:49:59.6829236Z 
+2026-12-02T12:49:59.6838793Z Download of LibreOffice_26.8.3_Win_x86-64.msi (358.88 MB) completed.
+2026-12-02T12:50:05.6714007Z Hashes match.
+2026-12-02T12:50:05.7315849Z Installing libreoffice-fresh...
+2026-12-02T12:51:21.9704848Z libreoffice-fresh has been installed.
+2026-12-02T12:51:22.1458404Z   libreoffice-fresh may be able to be automatically uninstalled.
+2026-12-02T12:51:22.2543672Z  The install of libreoffice-fresh was successful.
+2026-12-02T12:51:22.2547431Z   Deployed to 'C:\Program Files\LibreOffice\'
+2026-12-02T12:51:22.2713356Z 
+2026-12-02T12:51:22.2713714Z Chocolatey installed 1/1 packages. 
+2026-12-02T12:51:22.2714246Z  See the log for details (C:\ProgramData\chocolatey\logs\chocolatey.log).
+2026-12-02T12:51:22.4158493Z choco_seconds=105.1
+2026-12-02T12:51:22.4407153Z True

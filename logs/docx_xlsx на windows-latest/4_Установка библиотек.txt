@@ -1,0 +1,31 @@
+﻿2026-12-02T12:49:35.1276217Z ##[group]Run python -m pip install --upgrade pip
+2026-12-02T12:49:35.1276733Z [36;1mpython -m pip install --upgrade pip[0m
+2026-12-02T12:49:35.1277110Z [36;1mpython -m pip install python-docx openpyxl[0m
+2026-12-02T12:49:35.2016706Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-02T12:49:35.2017182Z env:
+2026-12-02T12:49:35.2017525Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:49:35.2018142Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+2026-12-02T12:49:35.2018740Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:49:35.2019276Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:49:35.2019805Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:49:35.2020241Z ##[endgroup]
+2026-12-02T12:49:39.9197011Z Requirement already satisfied: pip in C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages (26.3)
+2026-12-02T12:49:42.1299348Z Collecting python-docx
+2026-12-02T12:49:42.3870558Z   Downloading python_docx-1.2.0-py3-none-any.whl.metadata (2.0 kB)
+2026-12-02T12:49:42.5029291Z Collecting openpyxl
+2026-12-02T12:49:42.5189659Z   Downloading openpyxl-3.1.5-py2.py3-none-any.whl.metadata (2.5 kB)
+2026-12-02T12:49:42.9177778Z Collecting lxml>=3.1.0 (from python-docx)
+2026-12-02T12:49:42.9336118Z   Downloading lxml-6.2.1-cp312-cp312-win_amd64.whl.metadata (4.7 kB)
+2026-12-02T12:49:43.0052706Z Collecting typing_extensions>=4.9.0 (from python-docx)
+2026-12-02T12:49:43.0202248Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-02T12:49:43.0807893Z Collecting et-xmlfile (from openpyxl)
+2026-12-02T12:49:43.0946062Z   Downloading et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)
+2026-12-02T12:49:43.1318558Z Downloading python_docx-1.2.0-py3-none-any.whl (252 kB)
+2026-12-02T12:49:43.2239859Z Downloading openpyxl-3.1.5-py2.py3-none-any.whl (250 kB)
+2026-12-02T12:49:43.2640716Z Downloading lxml-6.2.1-cp312-cp312-win_amd64.whl (4.1 MB)
+2026-12-02T12:49:43.3665374Z    ---------------------------------------- 4.1/4.1 MB 40.5 MB/s  0:00:00
+2026-12-02T12:49:43.3808344Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-02T12:49:43.4131628Z Downloading et_xmlfile-2.0.0-py3-none-any.whl (18 kB)
+2026-12-02T12:49:43.5217182Z Installing collected packages: typing_extensions, lxml, et-xmlfile, python-docx, openpyxl
+2026-12-02T12:49:45.0825787Z 
+2026-12-02T12:49:45.0846551Z Successfully installed et-xmlfile-2.0.0 lxml-6.2.1 openpyxl-3.1.5 python-docx-1.2.0 typing_extensions-4.16.0

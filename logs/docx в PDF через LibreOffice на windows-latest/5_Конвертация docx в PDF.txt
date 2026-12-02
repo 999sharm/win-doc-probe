@@ -1,0 +1,16 @@
+﻿2026-12-02T12:51:22.4810298Z ##[group]Run New-Item -ItemType Directory -Force out | Out-Null
+2026-12-02T12:51:22.4810862Z [36;1mNew-Item -ItemType Directory -Force out | Out-Null[0m
+2026-12-02T12:51:22.4811261Z [36;1m$sw = [Diagnostics.Stopwatch]::StartNew()[0m
+2026-12-02T12:51:22.4812296Z [36;1m& "C:\Program Files\LibreOffice\program\soffice.exe" --headless --norestore --convert-to pdf --outdir out fixtures\gost_akt_fixture.docx[0m
+2026-12-02T12:51:22.4812975Z [36;1m$sw.Stop()[0m
+2026-12-02T12:51:22.4813399Z [36;1m"convert_seconds=$([math]::Round($sw.Elapsed.TotalSeconds,1))" | Tee-Object -FilePath convert_time.txt[0m
+2026-12-02T12:51:22.4813918Z [36;1mGet-ChildItem out | Format-Table Name, Length[0m
+2026-12-02T12:51:22.4899019Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-02T12:51:22.4899361Z env:
+2026-12-02T12:51:22.4899632Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:51:22.4900103Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+2026-12-02T12:51:22.4901463Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:51:22.4901873Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:51:22.4902283Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+2026-12-02T12:51:22.4902590Z ##[endgroup]
+2026-12-02T12:51:22.9452817Z convert_seconds=0
